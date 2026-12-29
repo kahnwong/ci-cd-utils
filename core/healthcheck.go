@@ -8,7 +8,7 @@ import (
 	"net/url"
 	"time"
 
-	"github.com/carlmjohnson/requests"
+	"github.com/gophertools/requests/v2"
 	"github.com/rs/zerolog/log"
 )
 
