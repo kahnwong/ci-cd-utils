@@ -1,0 +1,23 @@
+go.mod
+  s_f0a68cc412767f::t_3ba7c704704d03 6
+core/healthcheck.go
+  s_f0a68cc412767f::t_dfa6e195cecd30 11
+go.sum
+  s_f0a68cc412767f::t_bd13d74fd6e202 2-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c538f9f482f1a63cfe8b0022c8ce0912ebd10132",
+  "prompts": {},
+  "sessions": {
+    "s_f0a68cc412767f": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2c034-9121-74dd-a2c7-fc0e8d7ebb17",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Karn Wong <karn@karnwong.me>"
+    }
+  }
+}
